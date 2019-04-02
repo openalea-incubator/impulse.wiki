@@ -25,5 +25,7 @@ D^{\alpha} * Elong *R_{supply}
   * Loïc & Christophe: ArchiSimple with C#
 
 * Soil:
-  * 
+  * Gaetan & co: A datastructure Soil 3D ad a 3D Grid
+* Shoot:
+  * Organogenesis based on C / N / H20
     
