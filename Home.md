@@ -27,5 +27,8 @@ D^{\alpha} * Elong *R_{supply}
 * Soil:
   * Gaetan & co: A datastructure Soil 3D ad a 3D Grid
 * Shoot:
-  * Organogenesis based on C / N / H20
+  * Christian & Romain: Organogenesis based on C / N / H20
+  * Function: 
+     1. respiration, senescence, allocation of C and N
+     2. How to drive the morphogenesis based on water? 
     
