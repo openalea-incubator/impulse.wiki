@@ -1,4 +1,6 @@
-# 2/04 objectives: define datastructure / functions API for competition for light and C/N/H20 modelling
+# objectives: define datastructure / functions API for competition for light and C/N/H20 modelling
+
+April, 2
 
 Alexandra / Christian: define data structure for plant shoot / mixed population and macro functions for environmentally mediated interaction (competition for light / microclimate)
  
