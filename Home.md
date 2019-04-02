@@ -1,1 +1,1 @@
-Welcome to the impulse wiki!
+Welcome to the impulse hackaton wiki!
